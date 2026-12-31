@@ -37,7 +37,7 @@ function App() {
 
       setShortUrl(`https://url-shortener-api-6w4r.onrender.com/${data.data.shortId}`)
     } catch (err) {
-      setError('Backend se connect nahi ho pa raha. Check karo server running hai ya nahi.')
+      setError('Cant connect to backend. Check server if it is running or not.')
       console.error(err)
     } finally {
       setLoading(false)
@@ -124,7 +124,7 @@ function App() {
                     await navigator.clipboard.writeText(shortUrl)
                     setCopied(true)
                   } catch (err) {
-                    setError('Link copy nahi ho paya. Manually copy karo.')
+                    setError('Link not copied. Try manually .')
                   }
                 }}
               >
